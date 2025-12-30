@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>EMI Trap Calculator – Check If Your EMI Is Safe or Risky</title>
+    <meta name="description" content="Free EMI Trap Calculator. Check if your EMI is SAFE, RISKY, or a DEBT TRAP based on your salary. Instant result. No login." />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<header>
+    <h1>EMI Trap Calculator</h1>
+    <p>Know if your EMI is <strong>Safe</strong>, <strong>Risky</strong>, or a <strong>Debt Trap</strong>.</p>
+</header>
+
+<main>
+    <section class="calculator">
+        <label>
+            Monthly Take-Home Salary (₹)
+            <input type="number" id="salary" placeholder="e.g. 60000" />
+        </label>
+
+        <label>
+            Total Monthly EMI (₹)
+            <input type="number" id="emi" placeholder="e.g. 25000" />
+        </label>
+
+        <button onclick="calculateEMI()">Check EMI Status</button>
+
+        <div id="result" class="result hidden"></div>
+    </section>
+
+    <section class="content">
+        <h2>What Is an EMI Trap?</h2>
+        <p>
+            An EMI trap happens when too much of your monthly income goes into EMIs,
+            leaving little for savings, emergencies, or daily expenses.
+        </p>
+
+        <h2>Safe EMI Rule</h2>
+        <ul>
+            <li><strong>≤ 30%</strong> of salary → Safe</li>
+            <li><strong>31% – 40%</strong> → Risky</li>
+            <li><strong>> 40%</strong> → EMI Trap</li>
+        </ul>
+
+        <h2>Why This Calculator Matters</h2>
+        <p>
+            Many people accept loans without checking long-term stress.
+            This tool gives a fast reality check before it becomes a problem.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 emitrap.in</p>
+</footer>
+
+<script src="assets/js/emi-calculator.js"></script>
+</body>
+</html>
